@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduAid connects students with learning resources and educational support.">
+  <title>EduAid | Learn without limits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">E</span> EduAid</a>
+    <nav><a href="#features">Features</a><a href="#resources">Resources</a><a href="#support">Get support</a></nav>
+    <a class="nav-cta" href="#join">Join EduAid <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> EDUCATION SHOULD HAVE NO BARRIERS</div>
+        <h1>Your goals.<br><span>Our support.</span></h1>
+        <p class="hero-text">A helping hand for every learner. Discover study resources, connect with support and take your next step with confidence.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#join">Get started <span>→</span></a>
+          <a class="text-link" href="#resources">Explore resources ↓</a>
+        </div>
+        <div class="hero-note"><div class="avatar-stack"><i>✦</i><i>✎</i><i>◎</i></div><span>Learning opportunities, made more accessible.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card card-main">
+          <div class="art-icon">✦</div><div class="art-small">YOUR LEARNING JOURNEY</div>
+          <div class="art-title">One step<br>at a time.</div>
+          <div class="progress-label"><span>Keep moving forward</span><b>100%</b></div>
+          <div class="progress"><span></span></div>
+        </div>
+        <div class="floating-tag tag-top">✧ Learn</div>
+        <div class="floating-tag tag-bottom">↗ Grow</div>
+        <div class="art-spark">✳</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>01</strong><span>Start with your goals</span></div>
+      <div><strong>02</strong><span>Find useful resources</span></div>
+      <div><strong>03</strong><span>Ask for support</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><div><div class="eyebrow">WHAT EDUAID DOES</div><h2>Support that moves<br>you <span>forward.</span></h2></div><p>Simple tools designed to help students find information and make informed decisions about their education.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon violet">▤</div><h3>Study resources</h3><p>Explore useful learning links and build your knowledge, one topic at a time.</p><a href="#resources">Explore resources ↗</a></article>
+        <article class="feature-card"><div class="feature-icon peach">✧</div><h3>Student support</h3><p>Tell us what you need help with and keep a record of your support request.</p><a href="#support">Request help ↗</a></article>
+        <article class="feature-card"><div class="feature-icon mint">◎</div><h3>Student community</h3><p>Start by registering your interests and make your learning goals visible.</p><a href="#join">Join EduAid ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section resources-section" id="resources">
+      <div class="section-heading"><div><div class="eyebrow">LEARNING CORNER</div><h2>Resources to <span>begin.</span></h2></div><p>A starter collection of trusted educational platforms. Check each platform's current eligibility and terms.</p></div>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://diksha.gov.in/" target="_blank" rel="noopener"><span class="resource-symbol">D</span><span><b>DIKSHA</b><small>Learning content and school resources</small></span><span class="arrow">↗</span></a>
+        <a class="resource-card" href="https://swayam.gov.in/" target="_blank" rel="noopener"><span class="resource-symbol blue">S</span><span><b>SWAYAM</b><small>Online courses from Indian institutions</small></span><span class="arrow">↗</span></a>
+        <a class="resource-card" href="https://www.nptel.ac.in/" target="_blank" rel="noopener"><span class="resource-symbol orange">N</span><span><b>NPTEL</b><small>Engineering and science courses</small></span><span class="arrow">↗</span></a>
+        <a class="resource-card" href="https://scholarships.gov.in/" target="_blank" rel="noopener"><span class="resource-symbol green">₹</span><span><b>National Scholarship Portal</b><small>Official scholarship information</small></span><span class="arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="forms-section" id="join">
+      <div class="form-intro"><div class="eyebrow">YOUR NEXT CHAPTER</div><h2>Make room for<br><span>possibility.</span></h2><p>Register your student profile to get started. This demo stores the details in the project's local CSV file.</p><div class="mini-note">✦ &nbsp; Your journey starts with one small step.</div></div>
+      <form id="registerForm" class="panel">
+        <div class="panel-heading"><div><span class="step">01 / STUDENT PROFILE</span><h3>Join EduAid</h3></div><span class="panel-mark">✦</span></div>
+        <label for="name">Full name</label><input id="name" name="name" placeholder="Your name" maxlength="80" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" maxlength="120" required>
+        <label for="course">Course / class</label><input id="course" name="course" placeholder="e.g. First-year engineering" maxlength="100" required>
+        <button class="button primary full" type="submit">Create student profile <span>→</span></button>
+        <p class="form-message" id="registerMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="support-section" id="support">
+      <div><div class="eyebrow">WE'RE LISTENING</div><h2>What would help<br>you <span>today?</span></h2><p>Send a support request. Your message will be saved by the C backend for the demo.</p></div>
+      <form id="supportForm" class="support-form">
+        <label for="requestName">Your name</label><input id="requestName" name="name" placeholder="Name" maxlength="80" required>
+        <label for="category">I need help with</label><select id="category" name="category"><option>Study resources</option><option>Scholarship information</option><option>Learning guidance</option><option>Other</option></select>
+        <label for="message">Tell us a little more</label><textarea id="message" name="message" rows="3" maxlength="500" placeholder="Describe the support you are looking for..." required></textarea>
+        <button class="button dark full" type="submit">Send support request <span>→</span></button>
+        <p class="form-message" id="supportMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">E</span> EduAid</a><span>Learning is a right. Opportunity should be too.</span><small>Student-built hackathon prototype · 2026</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
